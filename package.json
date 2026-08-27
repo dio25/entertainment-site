@@ -18,7 +18,8 @@
     "react-dom": "^18.2.0",
     "remark-gfm": "^3.0.1",
     "tailwindcss": "^3.4.7",
-    "@supabase/supabase-js": "^2.8.0"
+    "@supabase/supabase-js": "^2.8.0",
+    "rehype-highlight": "^6.0.0"
   },
   "devDependencies": {
     "@types/node": "^20.3.1",
